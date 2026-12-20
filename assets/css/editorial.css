@@ -2,8 +2,8 @@
    Kittinat Gerdsri — Editorial redesign
    A warm magazine: cream paper with a faint grain, Instrument
    Serif headlines with italic accents, Newsreader for reading
-   text, Inter for small UI labels. Each section of the site has
-   its own accent colour (set below from the current nav link).
+   text, Inter for small UI labels. Colours follow the original
+   site palette: blue-grey paper and brand navy.
    Loaded after style.css and BEFORE any page theme (sports.css,
    music.css, core.css), so those pages keep their own looks.
    =========================================================== */
@@ -11,28 +11,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap');
 
 :root {
-  --ed-paper: #f5efe4;
-  --ed-paper-2: #ede4d4;
-  --ed-card: #fbf8f2;
-  --ed-ink: #231c17;
-  --ed-ink-2: #5f544b;
-  --ed-ink-3: #94877a;
-  --ed-rule: rgba(35, 28, 23, 0.16);
-  --ed-accent: #b9472a;
-  --ed-accent-soft: rgba(185, 71, 42, 0.12);
-  --ed-ochre: #d39a3a;
+  --ed-paper: #e8eef4;
+  --ed-paper-2: #f4f7fb;
+  --ed-card: #ffffff;
+  --ed-ink: #1b2a41;
+  --ed-ink-2: #4c5b70;
+  --ed-ink-3: #8593a8;
+  --ed-rule: rgba(27, 42, 65, 0.14);
+  --ed-accent: #1d4f9c;
+  --ed-accent-soft: rgba(29, 79, 156, 0.12);
+  --ed-ochre: #1d4f9c;
   --ed-display: 'Instrument Serif', 'Times New Roman', serif;
   --ed-serif: 'Newsreader', Georgia, serif;
   --ed-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --ed-radius: 14px;
-  --ed-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.14  0 0 0 0 0.11  0 0 0 0 0.09  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --ed-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.06  0 0 0 0 0.17  0 0 0 0 0.35  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 
   /* Re-point the original tokens. */
   --bg: var(--ed-paper);
   --bg-soft: var(--ed-paper-2);
   --navy: var(--ed-accent);
-  --navy-dark: #9a3920;
-  --navy-darker: #2b211b;
+  --navy-dark: #163c78;
+  --navy-darker: #0f2c59;
   --ink: var(--ed-ink);
   --ink-soft: var(--ed-ink-2);
   --line: var(--ed-rule);
@@ -46,40 +46,24 @@
   --font-body: var(--ed-sans);
   --max-width: 1240px;
   --radius: var(--ed-radius);
-  --shadow-soft: 0 18px 40px -24px rgba(60, 35, 20, 0.35);
+  --shadow-soft: 0 18px 40px -24px rgba(15, 44, 89, 0.35);
 }
 :root[data-theme="dark"] {
-  --ed-paper: #1a1613;
-  --ed-paper-2: #221d19;
-  --ed-card: #26201b;
-  --ed-ink: #efe6d8;
-  --ed-ink-2: #bcae9d;
-  --ed-ink-3: #85786a;
-  --ed-rule: rgba(239, 230, 216, 0.16);
-  --ed-accent: #e07a56;
-  --ed-accent-soft: rgba(224, 122, 86, 0.14);
-  --ed-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .9  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  --navy-dark: #f09474;
-  --navy-darker: #120f0d;
+  --ed-paper: #0a1120;
+  --ed-paper-2: #101a30;
+  --ed-card: #131f36;
+  --ed-ink: #dbe4f2;
+  --ed-ink-2: #9fb0c8;
+  --ed-ink-3: #6f819c;
+  --ed-rule: rgba(255, 255, 255, 0.14);
+  --ed-accent: #6ea1e8;
+  --ed-accent-soft: rgba(110, 161, 232, 0.16);
+  --ed-ochre: #6ea1e8;
+  --ed-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .7  0 0 0 0 .8  0 0 0 0 1  0 0 0 .04 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --navy-dark: #8fb8f0;
+  --navy-darker: #0f2c59;
   --shadow-soft: 0 18px 40px -24px rgba(0, 0, 0, 0.7);
 }
-
-/* Section accents, picked from the page's own nav link. */
-:root:has(a[href="core-discipline.html"][aria-current="page"]) { --ed-accent: #2f5591; --ed-accent-soft: rgba(47, 85, 145, 0.12); }
-:root:has(a[href="graphics-drawing.html"][aria-current="page"]) { --ed-accent: #8a3d74; --ed-accent-soft: rgba(138, 61, 116, 0.12); }
-:root:has(a[href="sports.html"][aria-current="page"]) { --ed-accent: #3f7340; --ed-accent-soft: rgba(63, 115, 64, 0.12); }
-:root:has(a[href="ai-coding.html"][aria-current="page"]) { --ed-accent: #1d7480; --ed-accent-soft: rgba(29, 116, 128, 0.12); }
-:root:has(a[href="3d-design-animation.html"][aria-current="page"]) { --ed-accent: #b8741a; --ed-accent-soft: rgba(184, 116, 26, 0.13); }
-:root:has(a[href="teamwork.html"][aria-current="page"]) { --ed-accent: #b9472a; --ed-accent-soft: rgba(185, 71, 42, 0.12); }
-:root:has(a[href="photography.html"][aria-current="page"]) { --ed-accent: #4d5b6b; --ed-accent-soft: rgba(77, 91, 107, 0.13); }
-:root:has(a[href="music.html"][aria-current="page"]) { --ed-accent: #93303f; --ed-accent-soft: rgba(147, 48, 63, 0.12); }
-:root[data-theme="dark"]:has(a[href="core-discipline.html"][aria-current="page"]) { --ed-accent: #7fa3e0; }
-:root[data-theme="dark"]:has(a[href="graphics-drawing.html"][aria-current="page"]) { --ed-accent: #d38bbf; }
-:root[data-theme="dark"]:has(a[href="sports.html"][aria-current="page"]) { --ed-accent: #8cc07f; }
-:root[data-theme="dark"]:has(a[href="ai-coding.html"][aria-current="page"]) { --ed-accent: #6cc3cc; }
-:root[data-theme="dark"]:has(a[href="3d-design-animation.html"][aria-current="page"]) { --ed-accent: #e5a650; }
-:root[data-theme="dark"]:has(a[href="photography.html"][aria-current="page"]) { --ed-accent: #a4b3c4; }
-:root[data-theme="dark"]:has(a[href="music.html"][aria-current="page"]) { --ed-accent: #e07a88; }
 
 html:lang(th) { --ed-display: 'Noto Serif Thai', serif; --ed-serif: 'Noto Serif Thai', serif; --ed-sans: 'Noto Sans Thai', Tahoma, sans-serif; --font-display: var(--ed-display); --font-body: var(--ed-sans); }
 html:lang(zh-CN) { --ed-display: 'Noto Serif SC', 'Songti SC', serif; --ed-serif: 'Noto Serif SC', serif; --ed-sans: 'Noto Sans SC', 'PingFang SC', sans-serif; --font-display: var(--ed-display); --font-body: var(--ed-sans); }
@@ -157,7 +141,7 @@ html[data-sticky-navbar="true"] .site-header { top: 0; }
 .nav-dropdown-menu, .settings-panel, .search-panel {
   background: var(--ed-card) !important;
   border: 1px solid var(--ed-rule) !important;
-  box-shadow: 0 24px 50px -24px rgba(60, 35, 20, 0.45) !important;
+  box-shadow: 0 24px 50px -24px rgba(15, 44, 89, 0.45) !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
 }
@@ -182,7 +166,7 @@ html[data-sticky-navbar="true"] .site-header { top: 0; }
     -webkit-backdrop-filter: none;
     border: none;
     border-bottom: 1px solid var(--ed-rule);
-    box-shadow: 0 30px 40px -30px rgba(60, 35, 20, 0.4);
+    box-shadow: 0 30px 40px -30px rgba(15, 44, 89, 0.4);
   }
   .main-nav > a, .main-nav .nav-dropdown-toggle { font-family: var(--ed-display); font-size: 1.9rem; letter-spacing: 0; text-transform: none; font-weight: 400; padding-left: 0; }
   .main-nav a[aria-current="page"] { background: none; font-style: italic; }
@@ -404,7 +388,7 @@ html:lang(zh-CN) .intro-pillars::before { content: '概要'; }
   border-radius: 12px;
   overflow: hidden;
   background: var(--ed-card);
-  box-shadow: 0 30px 60px -30px rgba(60, 35, 20, 0.55);
+  box-shadow: 0 30px 60px -30px rgba(15, 44, 89, 0.55);
 }
 .ed-photo img { width: 100%; height: 100%; object-fit: cover; }
 .ed-photo-main { inset: 0 14% 10% 0; }
@@ -421,12 +405,12 @@ html:lang(zh-CN) .intro-pillars::before { content: '概要'; }
   place-items: center;
   text-align: center;
   background: var(--ed-ochre);
-  color: #2b1d0e;
+  color: #fff;
   font-family: var(--ed-display);
   font-size: 1.05rem;
   line-height: 1;
   transform: rotate(-10deg);
-  box-shadow: 0 14px 30px -14px rgba(60, 35, 20, 0.6);
+  box-shadow: 0 14px 30px -14px rgba(15, 44, 89, 0.6);
 }
 .ed-stamp b { display: block; font-size: 2.2rem; font-weight: 400; }
 
@@ -475,7 +459,7 @@ html:lang(zh-CN) .intro-pillars::before { content: '概要'; }
 .ed-story { display: flex; flex-direction: column; color: var(--ed-ink); }
 .ed-story-media { aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; background: var(--ed-paper-2); margin-bottom: 14px; }
 .ed-story-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
-.ed-story-label { font-family: var(--ed-sans); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c); margin-bottom: 6px; }
+.ed-story-label { font-family: var(--ed-sans); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c, var(--ed-accent)); margin-bottom: 6px; }
 .ed-story-title { font-family: var(--ed-display); font-size: 1.65rem; line-height: 1.05; margin: 0 0 6px; }
 .ed-story-deck { font-family: var(--ed-serif); font-style: italic; font-size: 1rem; color: var(--ed-ink-2); margin: 0; }
 .ed-story.is-lead { grid-column: span 2; grid-row: span 2; }
@@ -484,7 +468,7 @@ html:lang(zh-CN) .intro-pillars::before { content: '概要'; }
 .ed-story.is-lead .ed-story-deck { font-size: 1.2rem; }
 @media (hover: hover) and (pointer: fine) {
   .ed-story:hover .ed-story-media img { transform: scale(1.04); }
-  .ed-story:hover .ed-story-title { color: var(--c); font-style: italic; }
+  .ed-story:hover .ed-story-title { color: var(--c, var(--ed-accent)); font-style: italic; }
 }
 
 @media (max-width: 1023px) {
@@ -521,3 +505,7 @@ html:lang(zh-CN) .intro-pillars::before { content: '概要'; }
 @media (max-width: 640px) {
   .ed-stories-head { flex-direction: column; align-items: flex-start; gap: 6px; }
 }
+
+/* Closing band keeps the brand navy in both themes. */
+.closing-cta { background: #1d4f9c !important; background-image: var(--ed-grain), linear-gradient(135deg, #1d4f9c, #0f2c59) !important; }
+.closing-cta .btn-primary { background: #fff; color: #0f2c59; }
