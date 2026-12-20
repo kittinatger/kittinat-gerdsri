@@ -1,0 +1,227 @@
+/* ===========================================================
+   Music — Swiss redesign. Replaces music.css on music.html.
+   Builds on swiss.css tokens. Counts/dots are filled in by the
+   page's inline script; the rail styles live in swiss.css.
+   =========================================================== */
+
+/* ---------- Hero ---------- */
+.page-music .mu-hero { padding: clamp(24px, 4vw, 48px) 0 0; }
+.mu-hero-card { position: relative; }
+.mu-record { display: none; }
+.mu-hero-inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--sw-gutter); }
+.mu-eyebrow {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0 0 18px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sw-ink);
+}
+.mu-eyebrow::before { content: ''; width: 0.62em; height: 0.62em; background: var(--sw-red); }
+.page-music .mu-hero h1 {
+  grid-column: 1 / -1;
+  font-size: clamp(4rem, 17vw, 16rem);
+  line-height: 0.8;
+  letter-spacing: -0.075em;
+  margin: 0 0 0.1em -0.04em;
+  max-width: none;
+}
+.page-music .mu-hero h1::after { content: '.'; color: var(--sw-red); }
+.page-music .mu-hero .tagline { grid-column: 1 / -1; margin: 0; }
+
+.mu-intro {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--sw-gutter) clamp(24px, 5vw, 80px);
+  margin-top: clamp(32px, 5vw, 64px);
+}
+
+/* Section index, same rows as the Home index. */
+.mu-index {
+  grid-column: 1 / -1;
+  margin-top: clamp(40px, 6vw, 80px);
+  border-top: 1px solid var(--sw-rule-strong);
+}
+.mu-index-card {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: baseline;
+  padding: clamp(14px, 1.8vw, 22px) 0;
+  border-bottom: 1px solid var(--sw-rule-strong);
+  color: var(--sw-ink);
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.mu-index-card .mu-no { grid-column: 1; font-size: 0.78rem; font-weight: 600; color: var(--sw-ink-3); }
+.mu-index-card b {
+  grid-column: 2 / span 6;
+  font-family: var(--sw-display);
+  font-size: clamp(1.8rem, 4.2vw, 3.6rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+.mu-index-card small { grid-column: 8 / span 3; font-size: 0.85rem; color: var(--sw-ink-2); }
+.mu-index-card small i { font-style: normal; font-weight: 700; color: var(--sw-ink); }
+.mu-index-card .mu-dots { grid-column: 11 / span 2; justify-self: end; }
+.mu-index-card::after { content: none; }
+@media (hover: hover) and (pointer: fine) {
+  .mu-index-card:hover { color: var(--sw-red); }
+}
+
+/* Medal tally chips (filled by script) */
+.mu-dots, .mu-medals { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.mu-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--sw-ink);
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  width: auto;
+  height: auto;
+}
+.mu-dot::before { content: ''; width: 8px; height: 8px; background: var(--sw-ink-3); }
+.mu-dot-g::before, .mu-dot-s::before, .mu-dot-b::before { background: var(--sw-red); }
+.mu-dot-h::before { background: var(--sw-ink); }
+
+/* ---------- Section heads ---------- */
+.mu-section { scroll-margin-top: 24px; }
+.page-music .mu-head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: start;
+  border-top: 1px solid var(--sw-rule-strong);
+  padding-top: 14px;
+  margin-bottom: clamp(28px, 4vw, 56px);
+}
+.mu-head-no { grid-column: 1 / span 3; font-size: 0.78rem; font-weight: 600; color: var(--sw-red); -webkit-text-stroke: 0; }
+.mu-head-main { grid-column: 4 / span 6; }
+.mu-head-meta { margin: 0 0 8px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sw-ink-2); display: flex; gap: 14px; align-items: center; }
+.mu-head-meta b { color: var(--sw-ink); }
+.page-music .mu-head h2 { margin: 0; font-size: clamp(2.4rem, 6.5vw, 5.6rem); line-height: 0.88; letter-spacing: -0.06em; }
+.page-music .mu-head .gallery-heading-controls { grid-column: 10 / span 3; justify-self: end; }
+.mu-head::before, .mu-head::after { content: none; }
+
+/* ---------- Performances ---------- */
+.mu-perfs { display: grid; gap: clamp(56px, 7vw, 104px); }
+.mu-perf { scroll-margin-top: 24px; }
+.perf-head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: baseline;
+  border-top: 1px solid var(--sw-rule);
+  padding-top: 12px;
+  margin-bottom: clamp(16px, 2vw, 24px);
+}
+.perf-no { grid-column: 1 / span 3; font-size: 0.78rem; font-weight: 600; color: var(--sw-ink-3); font-variant-numeric: tabular-nums; }
+.perf-head h3 { grid-column: 4 / span 9; margin: 0; font-size: clamp(1.5rem, 3vw, 2.6rem); line-height: 1; letter-spacing: -0.045em; }
+.perf-media {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: start;
+}
+.perf-media .video-frame { grid-column: 1 / span 8; margin: 0; background: #000; aspect-ratio: 16 / 9; }
+.perf-media .video-frame video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.perf-side { grid-column: 9 / span 4; display: grid; gap: 16px; align-content: start; }
+.perf-desc { margin: 0; font-size: 0.95rem; color: var(--sw-ink); border-top: 1px solid var(--sw-rule-strong); padding-top: 12px; }
+.perf-photo { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; background: var(--sw-surface); border-radius: 0; box-shadow: none; }
+.perf-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.perf-disc { display: none; }
+.mu-perf:nth-child(even) .video-frame { grid-column: 5 / span 8; grid-row: 1; }
+.mu-perf:nth-child(even) .perf-side { grid-column: 1 / span 4; grid-row: 1; }
+.mu-perf .credit { margin-top: 12px; }
+
+/* ---------- Awards ---------- */
+.page-music .mu-passes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(28px, 3vw, 40px) var(--sw-gutter);
+}
+.page-music .mu-passes figure {
+  position: relative;
+  aspect-ratio: auto;
+  display: flex;
+  flex-direction: column;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  transform: none;
+}
+.page-music .mu-passes figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--sw-surface);
+  padding: 6%;
+}
+.page-music .mu-passes figcaption {
+  display: grid;
+  gap: 4px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--sw-rule-strong);
+  font-size: 0.85rem;
+  color: var(--sw-ink);
+}
+.page-music .mu-passes figcaption b { font-size: 0.72rem; font-weight: 600; color: var(--sw-red); font-variant-numeric: tabular-nums; }
+.page-music .mu-passes figure::before, .page-music .mu-passes figure::after { content: none; }
+.page-music .mu-passes figure.is-filtered-out { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .page-music .mu-passes figure:hover img { transform: none; opacity: 0.85; }
+  .page-music .mu-passes figure:hover figcaption span { color: var(--sw-red); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .mu-intro { grid-template-columns: 1fr; }
+  .mu-index-card b { grid-column: 2 / span 7; }
+  .mu-index-card small { grid-column: 9 / span 4; }
+  .mu-index-card .mu-dots { grid-column: 2 / -1; justify-self: start; }
+  .mu-head-no { grid-column: 1 / -1; }
+  .mu-head-main { grid-column: 1 / span 8; }
+  .page-music .mu-head .gallery-heading-controls { grid-column: 9 / span 4; align-self: end; }
+  .perf-no { grid-column: 1 / -1; }
+  .perf-head h3 { grid-column: 1 / -1; }
+  .perf-media .video-frame, .mu-perf:nth-child(even) .video-frame { grid-column: 1 / -1; grid-row: auto; }
+  .perf-side, .mu-perf:nth-child(even) .perf-side { grid-column: 1 / -1; grid-row: auto; grid-template-columns: 1fr 1fr; }
+  .page-music .mu-passes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .page-music .mu-hero h1 { font-size: 30vw; }
+  .mu-index-card { grid-template-columns: 2.2em minmax(0, 1fr) auto; }
+  .mu-index-card .mu-no { grid-column: 1; }
+  .mu-index-card b { grid-column: 2; font-size: 1.9rem; }
+  .mu-index-card small { grid-column: 3; }
+  .mu-head-main, .page-music .mu-head .gallery-heading-controls { grid-column: 1 / -1; justify-self: start; }
+  .perf-side, .mu-perf:nth-child(even) .perf-side { grid-template-columns: 1fr; }
+}
+
+html:lang(th) .page-music .mu-hero h1, html:lang(zh-CN) .page-music .mu-hero h1 { font-size: clamp(3.6rem, 13vw, 10rem); line-height: 1.05; letter-spacing: -0.02em; }
+html:lang(th) .page-music :is(.mu-head h2, .perf-head h3), html:lang(zh-CN) .page-music :is(.mu-head h2, .perf-head h3) { line-height: 1.2; letter-spacing: -0.01em; }
+
+/* Neutralise the old ticket/perf card styling from style.css. */
+.page-music .mu-perf, .page-music .mu-perf:hover, .page-music .mu-perf.is-active { filter: none; transform: none; }
+.page-music .perf-head { padding: 12px 0 0; }
+.page-music .perf-media { padding: 0; align-items: start; }
+.page-music .perf-photo, .page-music .mu-perf:nth-child(even) .perf-photo,
+.page-music .mu-perf:hover .perf-photo, .page-music .mu-perf.is-active .perf-photo { transform: none; border: none; box-shadow: none; border-radius: 0; }
+.page-music .video-frame { border: none; box-shadow: none; }
+.page-music .mu-perf .credit { padding: 0; margin-top: 12px; }
