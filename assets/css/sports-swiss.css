@@ -36,7 +36,7 @@
   font-size: clamp(4rem, 15vw, 14rem);
   line-height: 0.8;
   letter-spacing: -0.07em;
-  margin: 0 0 0.12em -0.04em;
+  margin: 0 0 0.24em -0.04em;
   max-width: none;
 }
 .page-sports .sp-hero h1::after { content: '.'; color: var(--sw-red); }

@@ -1,0 +1,269 @@
+/* ===========================================================
+   Core Discipline — Swiss redesign. Replaces core.css and
+   core-viewer.css on core-discipline.html. Builds on swiss.css;
+   the rail styles live there too. Counts and medal tallies are
+   filled in by the page's inline script (data-cd-*).
+   =========================================================== */
+
+/* ---------- Hero ---------- */
+.page-core .cd-hero { padding: clamp(24px, 4vw, 48px) 0 0; }
+.cd-hero-card { position: relative; }
+.cd-draw { display: none; }
+.cd-hero-inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--sw-gutter); }
+.cd-eyebrow {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0 0 18px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sw-ink);
+  font-family: var(--sw-text);
+}
+.cd-eyebrow::before { content: ''; width: 0.62em; height: 0.62em; background: var(--sw-red); }
+.page-core .cd-hero h1 {
+  grid-column: 1 / -1;
+  font-size: clamp(3.6rem, 12.5vw, 12rem);
+  line-height: 0.82;
+  letter-spacing: -0.07em;
+  margin: 0 0 0.24em -0.03em;
+  max-width: 9ch;
+}
+.page-core .cd-hero h1::after { content: '.'; color: var(--sw-red); }
+.page-core .cd-hero .tagline { grid-column: 1 / -1; margin: 0; }
+.cd-intro {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--sw-gutter) clamp(24px, 5vw, 80px);
+  margin-top: clamp(32px, 5vw, 64px);
+}
+
+/* Subject index. */
+.cd-index {
+  grid-column: 1 / -1;
+  display: block;
+  margin-top: clamp(40px, 6vw, 80px);
+  border-top: 1px solid var(--sw-rule-strong);
+}
+.cd-index-card {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: baseline;
+  padding: clamp(14px, 1.8vw, 22px) 0;
+  border: none;
+  border-bottom: 1px solid var(--sw-rule-strong);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--sw-ink);
+  transform: none;
+}
+.cd-index-card::before, .cd-index-card::after { content: none; }
+.cd-index-card .cd-no { grid-column: 1; font-family: var(--sw-text); font-size: 0.78rem; font-weight: 600; color: var(--sw-ink-3); }
+.cd-index-card b {
+  grid-column: 2 / span 6;
+  font-family: var(--sw-display);
+  font-size: clamp(1.8rem, 4.2vw, 3.6rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+.cd-index-card small { grid-column: 8 / span 2; font-size: 0.85rem; color: var(--sw-ink-2); font-family: var(--sw-text); }
+.cd-index-card small i { font-style: normal; font-weight: 700; color: var(--sw-ink); }
+.cd-index-card .cd-dots { grid-column: 10 / span 3; justify-self: end; }
+@media (hover: hover) and (pointer: fine) {
+  .cd-index-card:hover { color: var(--sw-red); transform: none; box-shadow: none; background: none; }
+}
+
+/* Medal tallies (filled by script). */
+.cd-dots, .cd-medals { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.cd-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--sw-text);
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--sw-ink);
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  width: auto;
+  height: auto;
+  box-shadow: none;
+}
+.cd-dot::before { content: ''; width: 8px; height: 8px; background: var(--sw-ink-3); }
+.cd-dot-g::before, .cd-dot-s::before, .cd-dot-b::before { background: var(--sw-red); }
+.cd-dot-h::before { background: var(--sw-ink); }
+
+/* ---------- Subject sections ---------- */
+.page-core .cd-section { scroll-margin-top: 24px; background: none; }
+.page-core .cd-section::before, .page-core .cd-section::after { content: none; }
+.cd-sec-top {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: center;
+  border-top: 1px solid var(--sw-rule-strong);
+  padding-top: 14px;
+  background: none;
+  border-bottom: none;
+}
+.cd-sec-top .cd-no { grid-column: 1 / span 3; font-family: var(--sw-text); font-size: 0.78rem; font-weight: 600; color: var(--sw-red); }
+.cd-meta { grid-column: 4 / span 4; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sw-ink-2); font-family: var(--sw-text); }
+.cd-meta b { color: var(--sw-ink); }
+.cd-sec-top .cd-medals { grid-column: 8 / span 5; justify-self: end; }
+.page-core .cd-section .gallery-heading {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sw-gutter);
+  align-items: end;
+  border-top: none;
+  padding-top: 6px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+.page-core .cd-section .gallery-heading > :first-child { grid-column: 4 / span 6; }
+.page-core .cd-section .gallery-heading h2 {
+  margin: 0;
+  font-family: var(--sw-display);
+  font-size: clamp(2.6rem, 7.5vw, 6.6rem);
+  font-weight: 600;
+  line-height: 0.86;
+  letter-spacing: -0.065em;
+  color: var(--sw-ink);
+}
+.page-core .cd-section .gallery-heading h2::before, .page-core .cd-section .gallery-heading h2::after { content: none; }
+.page-core .cd-section .gallery-heading-controls { grid-column: 10 / span 3; justify-self: end; }
+
+/* ---------- Certificate grids (one system for every subject) ---------- */
+.page-core .cd-board,
+.page-core .cd-ledger,
+.page-core .cd-slides,
+.page-core .cd-diptych {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(28px, 3vw, 40px) var(--sw-gutter);
+  padding: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
+  counter-reset: cd-cert;
+}
+.page-core .cd-diptych { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.page-core .cd-board::before, .page-core .cd-board::after,
+.page-core .cd-ledger::before, .page-core .cd-ledger::after,
+.page-core .cd-slides::before, .page-core .cd-slides::after,
+.page-core .cd-diptych::before, .page-core .cd-diptych::after { content: none; }
+.page-core .cd-section .gallery figure {
+  counter-increment: cd-cert;
+  position: relative;
+  margin: 0;
+  padding: 0 0 26px;
+  aspect-ratio: auto;
+  display: block;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  rotate: none;
+  overflow: visible;
+  filter: none;
+}
+.page-core .cd-section .gallery figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  padding: 7%;
+  background: var(--sw-surface);
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  filter: none;
+  transition: opacity 0.2s ease;
+}
+.page-core .cd-diptych figure img { aspect-ratio: 16 / 10; }
+/* Index number + year under each certificate. */
+.page-core .cd-section .gallery figure::before {
+  content: counter(cd-cert, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  inset: auto auto 0 0;
+  width: auto;
+  height: auto;
+  font-family: var(--sw-text);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--sw-ink-3);
+  font-variant-numeric: tabular-nums;
+  background: none;
+  border: none;
+  transform: none;
+  box-shadow: none;
+}
+.page-core .cd-section .gallery figure::after {
+  content: attr(data-year);
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  inset: auto 0 0 auto;
+  width: auto;
+  height: auto;
+  font-family: var(--sw-text);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--sw-ink);
+  font-variant-numeric: tabular-nums;
+  background: none;
+  border: none;
+  transform: none;
+  box-shadow: none;
+}
+.page-core .cd-section .gallery figure > :not(img):not(.award-badge) { display: none; }
+.page-core .cd-section .gallery figure .award-badge { display: block; }
+.page-core .cd-section .gallery figure.is-filtered-out { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .page-core .cd-section .gallery figure:hover { transform: none; box-shadow: none; }
+  .page-core .cd-section .gallery figure:hover img { transform: none; opacity: 0.82; }
+  .page-core .cd-section .gallery figure:hover::before { color: var(--sw-red); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .cd-intro { grid-template-columns: 1fr; }
+  .cd-index-card b { grid-column: 2 / span 6; }
+  .cd-index-card small { grid-column: 8 / span 5; justify-self: end; }
+  .cd-index-card .cd-dots { grid-column: 2 / -1; justify-self: start; }
+  .cd-sec-top .cd-no { grid-column: 1 / span 2; }
+  .cd-meta { grid-column: 3 / span 5; }
+  .page-core .cd-section .gallery-heading > :first-child { grid-column: 1 / span 8; }
+  .page-core .cd-section .gallery-heading-controls { grid-column: 9 / span 4; }
+  .page-core .cd-board, .page-core .cd-ledger, .page-core .cd-slides { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .page-core .cd-hero h1 { font-size: 19vw; }
+  .cd-index-card { grid-template-columns: 2.2em minmax(0, 1fr) auto; }
+  .cd-index-card .cd-no { grid-column: 1; }
+  .cd-index-card b { grid-column: 2; font-size: 1.9rem; }
+  .cd-index-card small { grid-column: 3; }
+  .cd-sec-top { grid-template-columns: auto minmax(0, 1fr); }
+  .cd-sec-top .cd-no, .cd-meta { grid-column: auto; }
+  .cd-sec-top .cd-medals { grid-column: 1 / -1; justify-self: start; }
+  .page-core .cd-section .gallery-heading > :first-child,
+  .page-core .cd-section .gallery-heading-controls { grid-column: 1 / -1; justify-self: start; }
+  .page-core .cd-board, .page-core .cd-ledger, .page-core .cd-slides, .page-core .cd-diptych { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+}
+
+html:lang(th) .page-core .cd-hero h1, html:lang(zh-CN) .page-core .cd-hero h1 { font-size: clamp(3.2rem, 10vw, 8rem); line-height: 1.08; letter-spacing: -0.02em; max-width: none; }
+html:lang(th) .page-core .cd-section .gallery-heading h2, html:lang(zh-CN) .page-core .cd-section .gallery-heading h2 { line-height: 1.15; letter-spacing: -0.01em; }

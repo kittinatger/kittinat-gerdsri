@@ -1018,3 +1018,17 @@ body:has(.sp-rail) .back-to-top { display: none; }
 .page-music .sp-rail:not(.in-performances) .sp-rail-sub { display: none !important; }
 
 .video-frame { box-shadow: none; border: none; }
+
+/* Inline CTA blocks (e.g. F1 version history): inverted, flush-left. */
+.cta {
+  background: var(--sw-invert-bg);
+  color: var(--sw-invert-ink);
+  text-align: left;
+  padding: clamp(32px, 5vw, 64px);
+}
+.cta h2 { color: var(--sw-invert-ink); }
+.cta p { color: color-mix(in srgb, var(--sw-invert-ink) 70%, transparent); }
+.cta .btn-primary { background: var(--sw-red); color: #fff; }
+@media (hover: hover) and (pointer: fine) {
+  .cta .btn-primary:hover { background: var(--sw-invert-ink); color: var(--sw-invert-bg); }
+}
