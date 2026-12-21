@@ -375,3 +375,60 @@ main [id] { scroll-margin-top: 150px; }
   color: var(--heading);
 }
 .gallery.dx-certs figure { position: relative; }
+
+/* ===========================================================
+   Project pages (Tally, Magnolia, GoFitr, F1 Animation, ...)
+   =========================================================== */
+.dx-hero-grid.is-solo { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+.dx-hero .breadcrumb { margin: 0 0 14px; font-size: 0.86rem; font-weight: 600; }
+.dx-hero .hero-actions { margin-top: 0; }
+.dx-frame-cover { aspect-ratio: 4 / 3; background: var(--bg-soft); display: grid; place-items: center; }
+.dx-frame-cover > img, .dx-frame-cover > video { grid-area: 1 / 1; width: 100%; height: 100%; object-fit: cover; }
+.dx-frame-cover.is-contain > img { object-fit: contain; padding: 12%; }
+
+/* Feature cards */
+.dx-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.dx-feature { position: relative; padding: clamp(20px, 2.6vw, 28px); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.dx-feature-no {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  background: var(--nav-hover-bg);
+  color: var(--navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.dx-feature h3 { margin: 0 0 8px; font-size: 1.3rem; color: var(--heading); }
+.dx-feature p { margin: 0; color: var(--ink-soft); line-height: 1.7; font-size: 0.96rem; }
+.dx-features > .dx-feature:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* Prose panel */
+.dx-prose { max-width: none; }
+.dx-prose .lede { margin: 0 0 1em; max-width: 78ch; }
+.dx-prose .lede:last-of-type { margin-bottom: 0; }
+
+/* "Try it yourself" panel in the brand navy */
+.dx-card.dx-try {
+  background: linear-gradient(135deg, #1d4f9c 0%, #0f2c59 100%);
+  border: none;
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+}
+.dx-try .lede { color: rgba(255, 255, 255, 0.88); }
+.dx-try a:not(.btn) { color: #fff; text-decoration: underline; }
+.dx-try .hero-actions { margin-top: 22px; }
+.dx-try .btn-primary { background: #fff; color: #0f2c59; }
+.dx-try .btn-outline { border-color: rgba(255, 255, 255, 0.6); color: #fff; background: transparent; }
+@media (hover: hover) and (pointer: fine) {
+  .dx-try .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
+}
+
+@media (max-width: 720px) {
+  .dx-features { grid-template-columns: 1fr; }
+}
+.dx-frame .theme-dark-only { display: none; }
+:root[data-theme="dark"] .dx-frame .theme-light-only { display: none; }
+:root[data-theme="dark"] .dx-frame .theme-dark-only { display: block; }

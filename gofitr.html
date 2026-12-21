@@ -28,6 +28,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#eef1f5">
 <link rel="stylesheet" href="assets/css/style.css?v=1792908238">
+<link rel="stylesheet" href="assets/css/disciplines.css?v=4">
 </head>
 <body>
 
@@ -65,10 +66,11 @@
 
 <main id="main-content">
 
-  <section class="page-hero">
-    <div class="wrap">
+  <section class="dx-hero">
+    <div class="wrap dx-hero-grid">
+      <div>
       <p class="breadcrumb"><a href="ai-coding.html">← AI / Coding / Robotics</a></p>
-      <p class="eyebrow">Project 03 · In Development</p>
+      <p class="dx-eyebrow">Project 03 · In Development</p>
       <h1>GoFitr</h1>
       <p class="tagline">Fitness tracking, kept private</p>
       <p class="lede">GoFitr is a local-first fitness tracker: log workouts with sets, reps, and weight, track body weight over time, and log meals against a fully local database of 500+ foods — all without an account or a server, since everything is stored right in your browser. Sign in with Google, Apple, or GitHub if you want a portable login, or just create a local username and password; either way, your data never leaves your device.</p>
@@ -76,52 +78,72 @@
         <a class="btn btn-primary" href="https://go-fitr-kittinat-gerdsri.vercel.app" target="_blank" rel="noopener">Try GoFitr →</a>
         <a class="btn btn-outline" href="https://github.com/kittinatger/gofitr-kittinat-gerdsri" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>What it does</h2>
-
-      <h3>Workout tracking</h3>
-      <p class="lede">Log workouts with multiple exercises, each with its own sets, reps, weight, and notes. A dashboard surfaces your current streak, weekly training volume, and weekly and total workout counts, and full workout history is filterable per exercise. Progress charts track max weight and total volume over time, alongside automatically tracked personal records.</p>
-
-      <h3>Nutrition tracking</h3>
-      <p class="lede">A daily food log against calorie and macro goals, backed by a built-in database of 500+ common foods, drinks, desserts, and dishes — browsable by category or searchable, with no external food API involved. Custom foods, saved meals, and bookmarked foods make repeat logging fast, and picking any food opens a detail view with serving size, macros, and a full micronutrient breakdown before it's added.</p>
-
-      <h3>Body weight &amp; accounts</h3>
-      <p class="lede">Body weight logging with a trend chart, a kg/lb unit toggle throughout, and full export/import of your data as JSON, or clearing it entirely. Sign in with Google, Apple, or GitHub through Clerk, or create a local account — each account's data stays private on that device, since nothing is synced to a server.</p>
-    </div>
-  </section>
-
-  <section class="section section-soft">
-    <div class="wrap">
-      <h2>Why I built it</h2>
-      <p class="lede">Most fitness and nutrition apps want an account, a subscription, and a copy of your data on their servers before they'll let you log a single set. GoFitr is the opposite bet: everything — workouts, meals, body weight, even the food database — lives entirely in your own browser, with social login available for convenience but never required. It's also a chance to build something substantial without reaching for a framework: no build step, no bundler, just HTML, CSS, and JavaScript doing the work directly.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <p class="lede">GoFitr is vanilla HTML, CSS, and JavaScript with no build step, using Chart.js for the progress and trend charts and Clerk for optional Google, Apple, and GitHub sign-in, run entirely from the client with no server-side auth code involved. All workout, nutrition, and body weight data lives in the browser's localStorage, scoped per account so local accounts on the same device stay isolated from each other. The nutrition database's 500+ entries, including full micronutrient breakdowns, are hand-authored and served locally rather than pulled from a live food API.</p>
-    </div>
-  </section>
-
-  <section class="section section-soft">
-    <div class="wrap">
-      <h2>Try it yourself</h2>
-      <p class="lede">The live app is free to use — create a local account in seconds, or sign in with Google, Apple, or GitHub, and start logging a workout or a meal. Nothing is sent anywhere but your own browser's storage.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://go-fitr-kittinat-gerdsri.vercel.app" target="_blank" rel="noopener">Explore GoFitr →</a>
+      </div>
+      <div class="dx-hero-media">
+        <div class="dx-frame dx-frame-cover"><img class="theme-light-only" src="assets/img/pages/ai-coding/10-gofitr-cover-light.png" alt="GoFitr logo" width="2000" height="2000">
+            <img class="theme-dark-only" src="assets/img/pages/ai-coding/10-gofitr-cover-dark.png" alt="GoFitr logo" width="2000" height="2000"></div>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <nav class="dx-subnav" aria-label="Page sections">
+    <div class="dx-subnav-inner dx-glass">
+      <a href="#what-it-does">What it does</a>
+      <a href="#why-i-built-it">Why I built it</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#try-it-yourself">Try it yourself</a>
+      <a href="#tools">Tools</a>
+      <a href="#good-to-know">Good to know</a>
+    </div>
+  </nav>
+
+  <section class="section" id="what-it-does">
     <div class="wrap">
-      <h3>Tools</h3>
-      <div class="chip-row">
+      <div class="dx-head"><h2><span class="dx-num">01</span>What it does</h2></div>
+
+      <div class="dx-features">
+        <article class="dx-feature"><span class="dx-feature-no">01</span><h3>Workout tracking</h3><p>Log workouts with multiple exercises, each with its own sets, reps, weight, and notes. A dashboard surfaces your current streak, weekly training volume, and weekly and total workout counts, and full workout history is filterable per exercise. Progress charts track max weight and total volume over time, alongside automatically tracked personal records.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">02</span><h3>Nutrition tracking</h3><p>A daily food log against calorie and macro goals, backed by a built-in database of 500+ common foods, drinks, desserts, and dishes — browsable by category or searchable, with no external food API involved. Custom foods, saved meals, and bookmarked foods make repeat logging fast, and picking any food opens a detail view with serving size, macros, and a full micronutrient breakdown before it's added.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">03</span><h3>Body weight &amp; accounts</h3><p>Body weight logging with a trend chart, a kg/lb unit toggle throughout, and full export/import of your data as JSON, or clearing it entirely. Sign in with Google, Apple, or GitHub through Clerk, or create a local account — each account's data stays private on that device, since nothing is synced to a server.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="why-i-built-it">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">02</span>Why I built it</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Most fitness and nutrition apps want an account, a subscription, and a copy of your data on their servers before they'll let you log a single set. GoFitr is the opposite bet: everything — workouts, meals, body weight, even the food database — lives entirely in your own browser, with social login available for convenience but never required. It's also a chance to build something substantial without reaching for a framework: no build step, no bundler, just HTML, CSS, and JavaScript doing the work directly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">03</span>How it works</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">GoFitr is vanilla HTML, CSS, and JavaScript with no build step, using Chart.js for the progress and trend charts and Clerk for optional Google, Apple, and GitHub sign-in, run entirely from the client with no server-side auth code involved. All workout, nutrition, and body weight data lives in the browser's localStorage, scoped per account so local accounts on the same device stay isolated from each other. The nutrition database's 500+ entries, including full micronutrient breakdowns, are hand-authored and served locally rather than pulled from a live food API.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="try-it-yourself">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">04</span>Try it yourself</h2></div>
+      <div class="dx-card dx-prose dx-try">
+        <p class="lede">The live app is free to use — create a local account in seconds, or sign in with Google, Apple, or GitHub, and start logging a workout or a meal. Nothing is sent anywhere but your own browser's storage.</p>
+        <div class="hero-actions">
+        <a class="btn btn-primary" href="https://go-fitr-kittinat-gerdsri.vercel.app" target="_blank" rel="noopener">Explore GoFitr →</a>
+      </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">05</span>Tools</h2></div>
+      <div class="chip-row dx-tools">
         <span class="chip">HTML5</span>
         <span class="chip">CSS3</span>
         <span class="chip">JavaScript</span>
@@ -132,10 +154,12 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="good-to-know">
     <div class="wrap">
-      <h3>Good to know</h3>
-      <p class="lede">GoFitr is still actively in development — features, design, and stored data are all subject to change without notice, so don't rely on it yet for anything you can't afford to lose. Since data lives in localStorage rather than a server, it's tied to the specific browser and device you used to log it: clearing site data, switching browsers, or switching devices means starting over unless you've exported a backup. The built-in nutrition database's values are hand-authored approximations from general nutrition knowledge, not sourced from a lab or certified database.</p>
+      <div class="dx-head"><h2><span class="dx-num">06</span>Good to know</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">GoFitr is still actively in development — features, design, and stored data are all subject to change without notice, so don't rely on it yet for anything you can't afford to lose. Since data lives in localStorage rather than a server, it's tied to the specific browser and device you used to log it: clearing site data, switching browsers, or switching devices means starting over unless you've exported a backup. The built-in nutrition database's values are hand-authored approximations from general nutrition knowledge, not sourced from a lab or certified database.</p>
+      </div>
     </div>
   </section>
 
@@ -209,5 +233,6 @@
   <script src="assets/js/translations.js?v=1797822806"></script>
   <script src="assets/js/search-index.js?v=1792999001"></script>
   <script src="assets/js/main.js?v=1792754128"></script>
+  <script src="assets/js/disciplines.js?v=4" defer></script>
 </body>
 </html>

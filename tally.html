@@ -28,6 +28,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#eef1f5">
 <link rel="stylesheet" href="assets/css/style.css?v=1792908238">
+<link rel="stylesheet" href="assets/css/disciplines.css?v=4">
 </head>
 <body>
 
@@ -65,10 +66,11 @@
 
 <main id="main-content">
 
-  <section class="page-hero">
-    <div class="wrap">
+  <section class="dx-hero">
+    <div class="wrap dx-hero-grid">
+      <div>
       <p class="breadcrumb"><a href="ai-coding.html">← AI / Coding / Robotics</a></p>
-      <p class="eyebrow">Project 01</p>
+      <p class="dx-eyebrow">Project 01</p>
       <h1>Tally</h1>
       <p class="tagline">Private personal finance, reimagined</p>
       <p class="lede">Tally started as a receipt scanner and has grown into a full personal finance and digital wallet app: AI-powered expense tracking, payment cards and wallet passes, splitting bills with friends, a chat assistant that can answer questions about your own spending, and biometric app lock with encrypted backups to keep it all safe. Every account's data is fully isolated, so you can create one on the live instance in seconds with nothing to deploy, or self-host your own.</p>
@@ -76,58 +78,75 @@
         <a class="btn btn-primary" href="https://tally-kittinat.vercel.app" target="_blank" rel="noopener">Try Tally →</a>
         <a class="btn btn-outline" href="https://github.com/kittinatger/tally-kittinat-gerdsri" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>What it does</h2>
-
-      <h3>Money tracking</h3>
-      <p class="lede">Log expenses and income manually, snap a photo of a receipt and let Google Gemini's vision API read the merchant, total, date, and category for you, or just talk — tap the mic, describe the transaction, and Tally transcribes and fills in the form. Set up an iOS Shortcut or Android share sheet and receipts can even import themselves from your photo library without opening the app. Money lives in wallets you can transfer between, each with its own currency; recurring rent, subscriptions, or salary log themselves on a schedule; budgets roll over month to month with an alert when a category nears its limit; savings goals track progress toward something you're saving for; and a debt/loan tracker keeps tabs on money lent or borrowed with an optional payoff schedule. Everything is searchable, filterable, and bulk-editable, with custom tags, categories you can rename, recolor, and re-icon, a dashboard you build yourself from 50+ widgets, and CSV or PDF export whenever you want the numbers elsewhere.</p>
-
-      <h3>Digital wallet</h3>
-      <p class="lede">A Wallet page brings money accounts, payment cards, and passes together in one Apple-Wallet-style stack. Payment cards keep card art and details for reference — only ever the last 4 digits, never a full card number. Passes cover generic cards, store cards, coupons, event tickets, boarding passes, gift cards, and transit passes, each with a visual editor, a pan/pinch-zoom crop tool for the logo and banner, and a gallery of premade designs you can pick from or submit your own to. A built-in generator and scanner covers QR, Code128, EAN-13, UPC-A, PDF417, and Aztec codes.</p>
-
-      <h3>Friends &amp; social</h3>
-      <p class="lede">Add other Tally users as friends or family, then split a bill evenly or by custom amounts — either just tracking who paid what, or generating a shareable link anyone can view without an account. A single combined figure nets out everything you owe a friend across splits and loans, and Challenges let you run a savings race, spending limit, or no-spend-days contest together, competitive or collaborative.</p>
-
-      <h3>Security, backup &amp; offline</h3>
-      <p class="lede">An app lock — a passcode, or biometric sign-in via Face ID, Touch ID, or Windows Hello — sits in front of the whole app, with a configurable inactivity timeout. A full backup can be exported and restored from a passphrase-protected file, encrypted client-side so the passphrase never reaches the server. Offline support keeps a sync queue running when you lose connection, so you can keep adding transactions, wallets, budgets, and everything else and catch up automatically once you're back online.</p>
-
-      <h3>AI &amp; tools</h3>
-      <p class="lede">A chat-style spending assistant answers questions like "how much did I spend on food this month" from your real transaction data, with a lighter fallback model for when the primary one is rate-limited. A dedicated Tools section adds a currency converter and discount/tip/loan calculators, and the whole app — including sign-in and onboarding — is translated into 16 languages, with right-to-left layout for Arabic and Urdu.</p>
-    </div>
-  </section>
-
-  <section class="section section-soft">
-    <div class="wrap">
-      <h2>Why I built it</h2>
-      <p class="lede">Most expense trackers ask you to hand your spending data to a third party — a company with an incentive to sell insights about your habits, or at minimum a server you don't control. Tally is the opposite: it's open-source and built for privacy, with no analytics and no data sharing. Anyone can sign up with just a username and password — no email required — or sign in with GitHub if you'd rather skip picking a password, and every account's expenses, categories, and balance are fully isolated behind hashed passwords and signed, httpOnly session cookies, so no other account on the same deployment can ever see or touch your data. Every feature since — wallet passes, friends and splits, encrypted backups, biometric lock — has grown along that same line: it's built to be a personal tool, not a product with a business model behind it.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <p class="lede">Tally is a Next.js (App Router) app written in TypeScript, styled with Tailwind CSS, and backed by Postgres — it deploys in one click to Vercel's free tier using a Neon database, and installs as an offline-capable PWA with a service-worker-backed sync queue for changes made while offline. Receipt scanning, voice transcription, and the spending assistant all run through Google's Gemini API, with a lighter fallback model kept in reserve for when the primary one is rate-limited, and every result surfaced for review before it's saved rather than written straight to the database. Automatic receipt import reuses that same pipeline, triggered by an iOS Shortcut or Android share sheet instead of the app itself. Biometric app lock runs on WebAuthn (Face ID, Touch ID, Windows Hello), encrypted backups are encrypted client-side before upload so the passphrase never reaches the server, and Resend sends password-reset and notification emails. When a detected amount is in a different currency than your default, Tally converts it automatically using live rates from the Frankfurter API. Every API route requires a valid session token, passwords are hashed with scrypt before storage, and sessions are signed with HMAC-SHA256 and expire after 30 days.</p>
-    </div>
-  </section>
-
-  <section class="section section-soft">
-    <div class="wrap">
-      <h2>Try it yourself</h2>
-      <p class="lede">You don't need to deploy anything — go to the live instance, create an account with just a username and password, and start tracking. It's free, takes a few seconds, and your data is completely private to your account; no one else, including other accounts on that deployment, can see it.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://tally-kittinat.vercel.app" target="_blank" rel="noopener">Create a Free Account →</a>
+      </div>
+      <div class="dx-hero-media">
+        <div class="dx-frame dx-frame-cover"><img class="theme-light-only" src="assets/img/pages/ai-coding/08-tally-cover-light.png" alt="Tally logo" width="2000" height="2000">
+            <img class="theme-dark-only" src="assets/img/pages/ai-coding/08-tally-cover-dark.png" alt="Tally logo" width="2000" height="2000"></div>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <nav class="dx-subnav" aria-label="Page sections">
+    <div class="dx-subnav-inner dx-glass">
+      <a href="#what-it-does">What it does</a>
+      <a href="#why-i-built-it">Why I built it</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#try-it-yourself">Try it yourself</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#tools">Tools</a>
+      <a href="#good-to-know">Good to know</a>
+    </div>
+  </nav>
+
+  <section class="section" id="what-it-does">
     <div class="wrap">
-      <div class="gallery-heading">
-        <h2>Screenshots</h2>
+      <div class="dx-head"><h2><span class="dx-num">01</span>What it does</h2></div>
+
+      <div class="dx-features">
+        <article class="dx-feature"><span class="dx-feature-no">01</span><h3>Money tracking</h3><p>Log expenses and income manually, snap a photo of a receipt and let Google Gemini's vision API read the merchant, total, date, and category for you, or just talk — tap the mic, describe the transaction, and Tally transcribes and fills in the form. Set up an iOS Shortcut or Android share sheet and receipts can even import themselves from your photo library without opening the app. Money lives in wallets you can transfer between, each with its own currency; recurring rent, subscriptions, or salary log themselves on a schedule; budgets roll over month to month with an alert when a category nears its limit; savings goals track progress toward something you're saving for; and a debt/loan tracker keeps tabs on money lent or borrowed with an optional payoff schedule. Everything is searchable, filterable, and bulk-editable, with custom tags, categories you can rename, recolor, and re-icon, a dashboard you build yourself from 50+ widgets, and CSV or PDF export whenever you want the numbers elsewhere.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">02</span><h3>Digital wallet</h3><p>A Wallet page brings money accounts, payment cards, and passes together in one Apple-Wallet-style stack. Payment cards keep card art and details for reference — only ever the last 4 digits, never a full card number. Passes cover generic cards, store cards, coupons, event tickets, boarding passes, gift cards, and transit passes, each with a visual editor, a pan/pinch-zoom crop tool for the logo and banner, and a gallery of premade designs you can pick from or submit your own to. A built-in generator and scanner covers QR, Code128, EAN-13, UPC-A, PDF417, and Aztec codes.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">03</span><h3>Friends &amp; social</h3><p>Add other Tally users as friends or family, then split a bill evenly or by custom amounts — either just tracking who paid what, or generating a shareable link anyone can view without an account. A single combined figure nets out everything you owe a friend across splits and loans, and Challenges let you run a savings race, spending limit, or no-spend-days contest together, competitive or collaborative.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">04</span><h3>Security, backup &amp; offline</h3><p>An app lock — a passcode, or biometric sign-in via Face ID, Touch ID, or Windows Hello — sits in front of the whole app, with a configurable inactivity timeout. A full backup can be exported and restored from a passphrase-protected file, encrypted client-side so the passphrase never reaches the server. Offline support keeps a sync queue running when you lose connection, so you can keep adding transactions, wallets, budgets, and everything else and catch up automatically once you're back online.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">05</span><h3>AI &amp; tools</h3><p>A chat-style spending assistant answers questions like "how much did I spend on food this month" from your real transaction data, with a lighter fallback model for when the primary one is rate-limited. A dedicated Tools section adds a currency converter and discount/tip/loan calculators, and the whole app — including sign-in and onboarding — is translated into 16 languages, with right-to-left layout for Arabic and Urdu.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="why-i-built-it">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">02</span>Why I built it</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Most expense trackers ask you to hand your spending data to a third party — a company with an incentive to sell insights about your habits, or at minimum a server you don't control. Tally is the opposite: it's open-source and built for privacy, with no analytics and no data sharing. Anyone can sign up with just a username and password — no email required — or sign in with GitHub if you'd rather skip picking a password, and every account's expenses, categories, and balance are fully isolated behind hashed passwords and signed, httpOnly session cookies, so no other account on the same deployment can ever see or touch your data. Every feature since — wallet passes, friends and splits, encrypted backups, biometric lock — has grown along that same line: it's built to be a personal tool, not a product with a business model behind it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">03</span>How it works</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Tally is a Next.js (App Router) app written in TypeScript, styled with Tailwind CSS, and backed by Postgres — it deploys in one click to Vercel's free tier using a Neon database, and installs as an offline-capable PWA with a service-worker-backed sync queue for changes made while offline. Receipt scanning, voice transcription, and the spending assistant all run through Google's Gemini API, with a lighter fallback model kept in reserve for when the primary one is rate-limited, and every result surfaced for review before it's saved rather than written straight to the database. Automatic receipt import reuses that same pipeline, triggered by an iOS Shortcut or Android share sheet instead of the app itself. Biometric app lock runs on WebAuthn (Face ID, Touch ID, Windows Hello), encrypted backups are encrypted client-side before upload so the passphrase never reaches the server, and Resend sends password-reset and notification emails. When a detected amount is in a different currency than your default, Tally converts it automatically using live rates from the Frankfurter API. Every API route requires a valid session token, passwords are hashed with scrypt before storage, and sessions are signed with HMAC-SHA256 and expire after 30 days.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="try-it-yourself">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">04</span>Try it yourself</h2></div>
+      <div class="dx-card dx-prose dx-try">
+        <p class="lede">You don't need to deploy anything — go to the live instance, create an account with just a username and password, and start tracking. It's free, takes a few seconds, and your data is completely private to your account; no one else, including other accounts on that deployment, can see it.</p>
+        <div class="hero-actions">
+        <a class="btn btn-primary" href="https://tally-kittinat.vercel.app" target="_blank" rel="noopener">Create a Free Account →</a>
+      </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="section" id="screenshots">
+    <div class="wrap">
+      <div class="gallery-heading dx-head">
+        <h2><span class="dx-num">05</span>Screenshots</h2>
       </div>
       <div class="gallery gallery-fan">
         <figure class="fan-panel bg-1">
@@ -171,10 +190,10 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="tools">
     <div class="wrap">
-      <h3>Tools</h3>
-      <div class="chip-row">
+      <div class="dx-head"><h2><span class="dx-num">06</span>Tools</h2></div>
+      <div class="chip-row dx-tools">
         <span class="chip">Next.js</span>
         <span class="chip">React</span>
         <span class="chip">TypeScript</span>
@@ -189,10 +208,12 @@
     </div>
   </section>
 
-  <section class="section section-soft">
+  <section class="section section-soft" id="good-to-know">
     <div class="wrap">
-      <h3>Good to know</h3>
-      <p class="lede">Account recovery is fully self-service now — reset a forgotten password by email, delete your account, or sign out of every device at once, all from Settings. Automatic receipt import leans on iOS Shortcuts or Android's share sheet rather than the app quietly watching your photo library in the background, so it needs a one-time setup rather than being fully invisible. And if you deploy your own instance rather than using the live one, receipt scanning, voice entry, and auto-import need a free Gemini API key from Google AI Studio, password-reset and notification emails need a free Resend API key, and the app needs a Postgres database, which Vercel provides for free through Neon — manual entry and CSV export work without any of the optional keys.</p>
+      <div class="dx-head"><h2><span class="dx-num">07</span>Good to know</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Account recovery is fully self-service now — reset a forgotten password by email, delete your account, or sign out of every device at once, all from Settings. Automatic receipt import leans on iOS Shortcuts or Android's share sheet rather than the app quietly watching your photo library in the background, so it needs a one-time setup rather than being fully invisible. And if you deploy your own instance rather than using the live one, receipt scanning, voice entry, and auto-import need a free Gemini API key from Google AI Studio, password-reset and notification emails need a free Resend API key, and the app needs a Postgres database, which Vercel provides for free through Neon — manual entry and CSV export work without any of the optional keys.</p>
+      </div>
     </div>
   </section>
 
@@ -266,5 +287,6 @@
   <script src="assets/js/translations.js?v=1797822806"></script>
   <script src="assets/js/search-index.js?v=1792999001"></script>
   <script src="assets/js/main.js?v=1792754128"></script>
+  <script src="assets/js/disciplines.js?v=4" defer></script>
 </body>
 </html>

@@ -28,6 +28,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#eef1f5">
 <link rel="stylesheet" href="assets/css/style.css?v=1792908238">
+<link rel="stylesheet" href="assets/css/disciplines.css?v=4">
 </head>
 <body>
 
@@ -65,10 +66,11 @@
 
 <main id="main-content">
 
-  <section class="page-hero">
-    <div class="wrap">
+  <section class="dx-hero">
+    <div class="wrap dx-hero-grid">
+      <div>
       <p class="breadcrumb"><a href="ai-coding.html">← AI / Coding / Robotics</a></p>
-      <p class="eyebrow">Project 02 · also in Graphics / Drawing</p>
+      <p class="dx-eyebrow">Project 02 · also in Graphics / Drawing</p>
       <h1>Magnolia</h1>
       <p class="tagline">Eco-cultural resort, reimagined</p>
       <p class="lede">Magnolia is a fictional eco-cultural resort concept set on 18 acres near Lake Conlin, just outside St. Cloud, Florida — a fully coded, responsive marketing site exploring hospitality branding, information architecture, and UI design for a retreat with four distinct "wings," each inspired by a different region of Asia, surrounding a shared garden atrium.</p>
@@ -76,30 +78,42 @@
         <a class="btn btn-primary" href="https://kittinatger.github.io/magnolia-hotel-concept/" target="_blank" rel="noopener">View Live Site →</a>
         <a class="btn btn-outline" href="https://github.com/kittinatger/magnolia-hotel-concept" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
+      </div>
+      <div class="dx-hero-media">
+        <div class="dx-frame dx-frame-cover is-contain"><img class="theme-light-only" src="assets/img/pages/magnolia/logo-green.svg" alt="Magnolia logo">
+            <img class="theme-dark-only" src="assets/img/pages/magnolia/logo-white.svg" alt="Magnolia logo"></div>
+      </div>
     </div>
   </section>
 
-  <section class="section">
+  <nav class="dx-subnav" aria-label="Page sections">
+    <div class="dx-subnav-inner dx-glass">
+      <a href="#what-it-does">What it does</a>
+      <a href="#the-business-concept">The business concept</a>
+      <a href="#why-i-built-it">Why I built it</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#try-it-yourself">Try it yourself</a>
+      <a href="#tools">Tools</a>
+      <a href="#good-to-know">Good to know</a>
+    </div>
+  </nav>
+
+  <section class="section" id="what-it-does">
     <div class="wrap">
-      <h2>What it does</h2>
+      <div class="dx-head"><h2><span class="dx-num">01</span>What it does</h2></div>
 
-      <h3>Four wings, one garden</h3>
-      <p class="lede">Four regional buildings — South, East, North, and West — each with its own architectural story drawn from a different corner of Asia, arranged around a shared Flower Garden Atrium at the property's center. Every wing is clickable for detail, matching the site's shared popup/modal system used across every interactive section.</p>
-
-      <h3>Rooms &amp; the grounds</h3>
-      <p class="lede">Four room tiers — Standard, Luxury Suites, Family Room Suite, and Resort Villas &amp; Bungalows — each with a demo reservation form, alongside the grounds themselves: a restaurant, spa, art gallery, pool/sauna/onsen, and market, each detailed in a shared popup.</p>
-
-      <h3>Experiences &amp; events</h3>
-      <p class="lede">Year-round programming across all four seasons, on-the-water and on-the-trail activities, cool-season programming on the lake, weddings and private events, a self-updating calendar of weekend shows and gatherings, and two membership tiers — Bud &amp; Bloom.</p>
-
-      <h3>Sustainability</h3>
-      <p class="lede">Rooftop solar across all four wings, rainwater collection and low-flow fixtures, native and drought-tolerant landscaping, and regionally sourced restaurant and market vendors — sustainability was the starting point for how Magnolia is built and run, not an afterthought layered onto how it looks.</p>
+      <div class="dx-features">
+        <article class="dx-feature"><span class="dx-feature-no">01</span><h3>Four wings, one garden</h3><p>Four regional buildings — South, East, North, and West — each with its own architectural story drawn from a different corner of Asia, arranged around a shared Flower Garden Atrium at the property's center. Every wing is clickable for detail, matching the site's shared popup/modal system used across every interactive section.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">02</span><h3>Rooms &amp; the grounds</h3><p>Four room tiers — Standard, Luxury Suites, Family Room Suite, and Resort Villas &amp; Bungalows — each with a demo reservation form, alongside the grounds themselves: a restaurant, spa, art gallery, pool/sauna/onsen, and market, each detailed in a shared popup.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">03</span><h3>Experiences &amp; events</h3><p>Year-round programming across all four seasons, on-the-water and on-the-trail activities, cool-season programming on the lake, weddings and private events, a self-updating calendar of weekend shows and gatherings, and two membership tiers — Bud &amp; Bloom.</p></article>
+        <article class="dx-feature"><span class="dx-feature-no">04</span><h3>Sustainability</h3><p>Rooftop solar across all four wings, rainwater collection and low-flow fixtures, native and drought-tolerant landscaping, and regionally sourced restaurant and market vendors — sustainability was the starting point for how Magnolia is built and run, not an afterthought layered onto how it looks.</p></article>
+      </div>
     </div>
   </section>
 
-  <section class="section section-soft">
+  <section class="section section-soft" id="the-business-concept">
     <div class="wrap">
-      <h2>The business concept</h2>
+      <div class="dx-head"><h2><span class="dx-num">02</span>The business concept</h2></div>
       <p class="lede">The site is grounded in a full business model canvas covering key partners, activities, and resources, the value proposition, customer segments, channels, cost structure, and revenue streams — the kind of strategic thinking that sits underneath the branding and UI, not just a marketing site designed in isolation.</p>
       <div class="gallery">
         <figure class="doc">
@@ -109,34 +123,41 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="why-i-built-it">
     <div class="wrap">
-      <h2>Why I built it</h2>
-      <p class="lede">Most of my coding work is app-shaped — Tally is a good example. Magnolia was a deliberate change of medium: a chance to practice hospitality branding and information architecture end to end, from a business model canvas through visual identity to a fully responsive, interactive site — without the constraints of a real client or a real property. It sits at the intersection of design and code on purpose, which is why it belongs in both places on this site.</p>
-    </div>
-  </section>
-
-  <section class="section section-soft">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <p class="lede">Magnolia is a static single-page site — plain HTML, CSS, and JavaScript, no framework or build step — deployed via GitHub Pages directly from the repository. A consistent popup/modal system handles every clickable section (the four wings, room tiers, grounds, activities), and the whole layout is fully responsive from mobile through desktop. Typography pairs Fraunces (serif) for display headings with Jost (sans-serif) for body text, both via Google Fonts, carrying the brand's calm, editorial feel through every section.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>Try it yourself</h2>
-      <p class="lede">The concept site is live and free to browse — explore the four wings, the room tiers, and the grounds, or open the reservation form to see the demo booking flow. Nothing is bookable; it's a design and development exercise, not a real hotel.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://kittinatger.github.io/magnolia-hotel-concept/" target="_blank" rel="noopener">Explore Magnolia →</a>
+      <div class="dx-head"><h2><span class="dx-num">03</span>Why I built it</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Most of my coding work is app-shaped — Tally is a good example. Magnolia was a deliberate change of medium: a chance to practice hospitality branding and information architecture end to end, from a business model canvas through visual identity to a fully responsive, interactive site — without the constraints of a real client or a real property. It sits at the intersection of design and code on purpose, which is why it belongs in both places on this site.</p>
       </div>
     </div>
   </section>
 
-  <section class="section section-soft">
+  <section class="section section-soft" id="how-it-works">
     <div class="wrap">
-      <h3>Tools</h3>
-      <div class="chip-row">
+      <div class="dx-head"><h2><span class="dx-num">04</span>How it works</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Magnolia is a static single-page site — plain HTML, CSS, and JavaScript, no framework or build step — deployed via GitHub Pages directly from the repository. A consistent popup/modal system handles every clickable section (the four wings, room tiers, grounds, activities), and the whole layout is fully responsive from mobile through desktop. Typography pairs Fraunces (serif) for display headings with Jost (sans-serif) for body text, both via Google Fonts, carrying the brand's calm, editorial feel through every section.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="try-it-yourself">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">05</span>Try it yourself</h2></div>
+      <div class="dx-card dx-prose dx-try">
+        <p class="lede">The concept site is live and free to browse — explore the four wings, the room tiers, and the grounds, or open the reservation form to see the demo booking flow. Nothing is bookable; it's a design and development exercise, not a real hotel.</p>
+        <div class="hero-actions">
+        <a class="btn btn-primary" href="https://kittinatger.github.io/magnolia-hotel-concept/" target="_blank" rel="noopener">Explore Magnolia →</a>
+      </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="section section-soft" id="tools">
+    <div class="wrap">
+      <div class="dx-head"><h2><span class="dx-num">06</span>Tools</h2></div>
+      <div class="chip-row dx-tools">
         <span class="chip">HTML5</span>
         <span class="chip">CSS3</span>
         <span class="chip">JavaScript</span>
@@ -146,10 +167,12 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="good-to-know">
     <div class="wrap">
-      <h3>Good to know</h3>
-      <p class="lede">Magnolia is a fictional concept created for design and development practice — it is not a real, bookable hotel. All pricing, availability, and reservation forms on the site are non-functional demos.</p>
+      <div class="dx-head"><h2><span class="dx-num">07</span>Good to know</h2></div>
+      <div class="dx-card dx-prose">
+        <p class="lede">Magnolia is a fictional concept created for design and development practice — it is not a real, bookable hotel. All pricing, availability, and reservation forms on the site are non-functional demos.</p>
+      </div>
     </div>
   </section>
 
@@ -223,5 +246,6 @@
   <script src="assets/js/translations.js?v=1797822806"></script>
   <script src="assets/js/search-index.js?v=1792999001"></script>
   <script src="assets/js/main.js?v=1792754128"></script>
+  <script src="assets/js/disciplines.js?v=4" defer></script>
 </body>
 </html>

@@ -28,6 +28,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#eef1f5">
 <link rel="stylesheet" href="assets/css/style.css?v=1792908238">
+<link rel="stylesheet" href="assets/css/disciplines.css?v=4">
 </head>
 <body>
 
@@ -65,20 +66,33 @@
 
 <main id="main-content">
 
-  <section class="page-hero">
-    <div class="wrap">
+  <section class="dx-hero">
+    <div class="wrap dx-hero-grid">
+      <div>
       <p class="breadcrumb"><a href="3d-design-animation.html">← 3D Design / Animation</a></p>
-      <p class="eyebrow">Project 02</p>
+      <p class="dx-eyebrow">Project 02</p>
       <h1>Will's Bites</h1>
       <p class="tagline">A brand built in 3D</p>
       <p class="lede">Will's Bites is an original snack brand imagined entirely in 3D — from the packaging design of the chip can to a fully animated short film. The project combines product modeling, branding, texturing, and storytelling, bringing a fictional product to life the way a real studio would pitch it.</p>
+      </div>
+      <div class="dx-hero-media">
+        <div class="dx-frame dx-frame-cover is-contain"><img src="assets/img/pages/3d-design-animation/12-wills-bites-keyart.png" alt="Will's Bites 3D key art — branded chip cans with chips falling around them" width="281" height="413"></div>
+      </div>
     </div>
   </section>
 
-  <section class="section">
+  <nav class="dx-subnav" aria-label="Page sections">
+    <div class="dx-subnav-inner dx-glass">
+      <a href="#the-film">The Film</a>
+      <a href="#key-art">Key Art</a>
+      <a href="#tools">Tools</a>
+    </div>
+  </nav>
+
+  <section class="section" id="the-film">
     <div class="wrap">
-      <div class="gallery-heading">
-        <h2>The Film</h2>
+      <div class="gallery-heading dx-head">
+        <h2><span class="dx-num">01</span>The Film</h2>
       </div>
       <div class="video-frame">
         <video src="assets/video/wills-bites-film.mp4" controls preload="metadata"></video>
@@ -87,10 +101,10 @@
     </div>
   </section>
 
-  <section class="section section-soft">
+  <section class="section section-soft" id="key-art">
     <div class="wrap">
-      <div class="gallery-heading">
-        <h2>Key Art</h2>
+      <div class="gallery-heading dx-head">
+        <h2><span class="dx-num">02</span>Key Art</h2>
       </div>
       <div class="gallery">
         <figure>
@@ -100,10 +114,10 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="tools">
     <div class="wrap">
-      <h3>Tools</h3>
-      <div class="chip-row">
+      <div class="dx-head"><h2><span class="dx-num">03</span>Tools</h2></div>
+      <div class="chip-row dx-tools">
         <span class="chip">Blender</span>
         <span class="chip">Adobe Illustrator</span>
       </div>
@@ -180,5 +194,6 @@
   <script src="assets/js/translations.js?v=1797822806"></script>
   <script src="assets/js/search-index.js?v=1792999001"></script>
   <script src="assets/js/main.js?v=1792754128"></script>
+  <script src="assets/js/disciplines.js?v=4" defer></script>
 </body>
 </html>
