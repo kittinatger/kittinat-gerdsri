@@ -28,6 +28,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#eef1f5">
 <link rel="stylesheet" href="assets/css/style.css?v=1792908238">
+<link rel="stylesheet" href="assets/css/disciplines.css?v=3">
 </head>
 <body>
 
@@ -65,18 +66,37 @@
 
 <main id="main-content">
 
-  <section class="page-hero">
-    <div class="wrap">
-      <h1>AI, Coding, and Robotics</h1>
-      <p class="tagline">Powered by intelligence</p>
-      <p class="lede">AI, coding, and robotics have become my way of exploring how ideas evolve into intelligent systems. I'm driven by the challenge of teaching machines to think, create, and assist—while refining my own logic and creativity in the process. From designing intuitive interfaces to building smart, adaptive algorithms and hands-on robots, I focus on blending human insight with computational precision. I stay curious, innovative, and committed to shaping technology that feels alive and meaningful.</p>
+  <section class="dx-hero">
+    <div class="wrap dx-hero-grid">
+      <div>
+        <p class="dx-eyebrow"><span>Python</span> · <span>Swift</span> · <span>micro:bit</span></p>
+        <h1>AI, Coding, and Robotics</h1>
+        <p class="tagline">Powered by intelligence</p>
+        <p class="lede">AI, coding, and robotics have become my way of exploring how ideas evolve into intelligent systems. I'm driven by the challenge of teaching machines to think, create, and assist—while refining my own logic and creativity in the process. From designing intuitive interfaces to building smart, adaptive algorithms and hands-on robots, I focus on blending human insight with computational precision. I stay curious, innovative, and committed to shaping technology that feels alive and meaningful.</p>
+      </div>
+      <div class="dx-hero-media">
+        <figure class="dx-frame" style="aspect-ratio:4/3"><img src="assets/img/pages/ai-coding/08-tally-cover-light.png" alt="" width="2000" height="2000" fetchpriority="high"></figure>
+        <div class="dx-stats">
+          <div class="dx-stat dx-glass"><b data-dx-count=".project-card">0</b><span>projects</span></div>
+          <div class="dx-stat dx-glass"><b data-dx-count=".dx-certs figure">0</b><span>certificates</span></div>
+          <div class="dx-stat dx-glass"><b data-dx-count=".chip-row .chip">0</b><span>tools</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section">
+  <nav class="dx-subnav" aria-label="Page sections">
+    <div class="dx-subnav-inner dx-glass">
+      <a href="#projects">Projects</a>
+      <a href="#awards">Awards</a>
+      <a href="#tools">Tools</a>
+    </div>
+  </nav>
+
+  <section class="section" id="projects">
     <div class="wrap">
-      <div class="gallery-heading">
-        <h2>Projects</h2>
+      <div class="gallery-heading dx-head">
+        <h2><span class="dx-num">01</span>Projects</h2>
       </div>
       <div class="project-grid">
         <a class="project-card" href="tally.html">
@@ -117,10 +137,10 @@
     </div>
   </section>
 
-  <section class="section section-soft">
+  <section class="section section-soft" id="awards">
     <div class="wrap">
-      <div class="gallery-heading">
-        <h2>Awards</h2>
+      <div class="gallery-heading dx-head">
+        <h2><span class="dx-num">02</span>Awards</h2>
         <div class="gallery-heading-controls">
           <div class="cert-filter">
             <button type="button" class="cert-filter-toggle sort-toggle" aria-haspopup="true" aria-expanded="false">
@@ -139,57 +159,71 @@
           </button>
         </div>
       </div>
-      <div class="gallery">
-        <figure data-date="2026-10-31" data-award="participate">
+      <div class="gallery dx-certs">
+        <figure data-caption="6th International Coding Olympiad 2026-2027 Certificate of Participation — Challenges by Codementum category" data-date="2026-10-31" data-award="participate">
           <img src="assets/img/pages/ai-coding/15-coding-olympiad-2026-participation.jpg" alt="6th International Coding Olympiad 2026-2027 Certificate of Participation — Challenges by Codementum category" data-full="assets/img/pages/ai-coding/15-coding-olympiad-2026-participation.jpg" loading="lazy" width="1238" height="879">
+          <figcaption><span class="dx-cap-title">6th International Coding Olympiad 2026-2027 Certificate of Participation — Challenges by Codementum category</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2026-09-21" data-award="participate">
+        <figure data-caption="Certificate of Participation for the Masterclass in Artificial Intelligence, organised with the University of Technology Sydney and Amnuay Silpa School" data-date="2026-09-21" data-award="participate">
           <img src="assets/img/pages/ai-coding/09-uts-ai-masterclass-certificate.jpg" alt="Certificate of Participation for the Masterclass in Artificial Intelligence, organised with the University of Technology Sydney and Amnuay Silpa School" data-full="assets/img/pages/ai-coding/09-uts-ai-masterclass-certificate.jpg" loading="lazy" width="1500" height="1125">
+          <figcaption><span class="dx-cap-title">Certificate of Participation for the Masterclass in Artificial Intelligence, organised with the University of Technology Sydney and Amnuay Silpa School</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2026-09-21" data-award="participate">
+        <figure data-caption="depa CODE/KIT certificate of completion for Basic HTML5 and CSS (12 hours)" data-date="2026-09-21" data-award="participate">
           <img src="assets/img/pages/ai-coding/10-codekit-html-css.jpg" alt="depa CODE/KIT certificate of completion for Basic HTML5 and CSS (12 hours)" data-full="assets/img/pages/ai-coding/10-codekit-html-css.jpg" loading="lazy" width="1600" height="1141">
+          <figcaption><span class="dx-cap-title">depa CODE/KIT certificate of completion for Basic HTML5 and CSS (12 hours)</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2026-09-21" data-award="participate">
+        <figure data-caption="depa CODE/KIT certificate of completion for Python for Data Science 1 (12 hours)" data-date="2026-09-21" data-award="participate">
           <img src="assets/img/pages/ai-coding/11-codekit-python-data-science.jpg" alt="depa CODE/KIT certificate of completion for Python for Data Science 1 (12 hours)" data-full="assets/img/pages/ai-coding/11-codekit-python-data-science.jpg" loading="lazy" width="1600" height="1141">
+          <figcaption><span class="dx-cap-title">depa CODE/KIT certificate of completion for Python for Data Science 1 (12 hours)</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2026-09-21" data-award="participate">
+        <figure data-caption="depa CODE/KIT certificate of completion for Coding in Everyday Life: AI Ethics & Strategy - AI CEO" data-date="2026-09-21" data-award="participate">
           <img src="assets/img/pages/ai-coding/12-codekit-ai-ethics-ceo.jpg" alt="depa CODE/KIT certificate of completion for Coding in Everyday Life: AI Ethics & Strategy - AI CEO" data-full="assets/img/pages/ai-coding/12-codekit-ai-ethics-ceo.jpg" loading="lazy" width="1600" height="1141">
+          <figcaption><span class="dx-cap-title">depa CODE/KIT certificate of completion for Coding in Everyday Life: AI Ethics & Strategy - AI CEO</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2026-09-21" data-award="participate">
+        <figure data-caption="depa CODE/KIT certificate of completion for Coding in Everyday Life: Computational Thinking Challenge" data-date="2026-09-21" data-award="participate">
           <img src="assets/img/pages/ai-coding/13-codekit-computational-thinking.jpg" alt="depa CODE/KIT certificate of completion for Coding in Everyday Life: Computational Thinking Challenge" data-full="assets/img/pages/ai-coding/13-codekit-computational-thinking.jpg" loading="lazy" width="1600" height="1141">
+          <figcaption><span class="dx-cap-title">depa CODE/KIT certificate of completion for Coding in Everyday Life: Computational Thinking Challenge</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2026-09-21" data-award="participate">
+        <figure data-caption="depa CODE/KIT certificate of completion for Coding in Everyday Life: Future Living & AI - Neo Bangkok 2045" data-date="2026-09-21" data-award="participate">
           <img src="assets/img/pages/ai-coding/14-codekit-future-living-ai.jpg" alt="depa CODE/KIT certificate of completion for Coding in Everyday Life: Future Living & AI - Neo Bangkok 2045" data-full="assets/img/pages/ai-coding/14-codekit-future-living-ai.jpg" loading="lazy" width="1600" height="1141">
+          <figcaption><span class="dx-cap-title">depa CODE/KIT certificate of completion for Coding in Everyday Life: Future Living & AI - Neo Bangkok 2045</span><span class="dx-cap-year">2026</span></figcaption>
         </figure>
-        <figure data-date="2025-03-01" data-award="bronze">
+        <figure data-caption="International STEM Olympiad Bronze Medal certificate for the Coding category" data-date="2025-03-01" data-award="bronze">
           <img src="assets/img/pages/ai-coding/01-stem-olympiad-bronze-coding.jpg" alt="International STEM Olympiad Bronze Medal certificate for the Coding category" data-full="assets/img/pages/ai-coding/01-stem-olympiad-bronze-coding.jpg" loading="lazy" width="2399" height="1696">
+          <figcaption><span class="dx-cap-title">International STEM Olympiad Bronze Medal certificate for the Coding category</span><span class="dx-cap-year">2025</span></figcaption>
         </figure>
-        <figure data-date="2025-02-16" data-award="attend">
+        <figure data-caption="Certificate of Attendance for the Fun with AI Projects course at Bangkok Design Week" data-date="2025-02-16" data-award="attend">
           <img src="assets/img/pages/ai-coding/04-fun-with-ai-projects-certificate.jpg" alt="Certificate of Attendance for the Fun with AI Projects course at Bangkok Design Week" data-full="assets/img/pages/ai-coding/04-fun-with-ai-projects-certificate.jpg" loading="lazy" width="1387" height="980">
+          <figcaption><span class="dx-cap-title">Certificate of Attendance for the Fun with AI Projects course at Bangkok Design Week</span><span class="dx-cap-year">2025</span></figcaption>
         </figure>
-        <figure data-date="2025-02-15" data-award="attend">
+        <figure data-caption="Certificate of Attendance for the Introduction to AI course at Bangkok Design Week" data-date="2025-02-15" data-award="attend">
           <img src="assets/img/pages/ai-coding/03-intro-to-ai-certificate.jpg" alt="Certificate of Attendance for the Introduction to AI course at Bangkok Design Week" data-full="assets/img/pages/ai-coding/03-intro-to-ai-certificate.jpg" loading="lazy" width="1390" height="974">
+          <figcaption><span class="dx-cap-title">Certificate of Attendance for the Introduction to AI course at Bangkok Design Week</span><span class="dx-cap-year">2025</span></figcaption>
         </figure>
-        <figure data-date="2025-01-18" data-award="bronze">
+        <figure data-caption="Southeast Asia Computer Science Olympiad Bronze Award certificate" data-date="2025-01-18" data-award="bronze">
           <img src="assets/img/pages/ai-coding/06-seacso-bronze-award.jpg" alt="Southeast Asia Computer Science Olympiad Bronze Award certificate" data-full="assets/img/pages/ai-coding/06-seacso-bronze-award.jpg" loading="lazy" width="1497" height="1055">
+          <figcaption><span class="dx-cap-title">Southeast Asia Computer Science Olympiad Bronze Award certificate</span><span class="dx-cap-year">2025</span></figcaption>
         </figure>
-        <figure data-date="2024-12-14" data-award="silver">
+        <figure data-caption="International STEM Olympiad Silver Medal certificate for the AI Challenge category" data-date="2024-12-14" data-award="silver">
           <img src="assets/img/pages/ai-coding/02-stem-olympiad-silver-ai.jpg" alt="International STEM Olympiad Silver Medal certificate for the AI Challenge category" data-full="assets/img/pages/ai-coding/02-stem-olympiad-silver-ai.jpg" loading="lazy" width="2399" height="1696">
+          <figcaption><span class="dx-cap-title">International STEM Olympiad Silver Medal certificate for the AI Challenge category</span><span class="dx-cap-year">2024</span></figcaption>
         </figure>
-        <figure data-date="2025-01-01" data-award="participate">
+        <figure data-caption="CodeCombat certificate of completion for Introduction to Computer Science" data-date="2025-01-01" data-award="participate">
           <img src="assets/img/pages/ai-coding/05-codecombat-certificate.jpg" alt="CodeCombat certificate of completion for Introduction to Computer Science" data-full="assets/img/pages/ai-coding/05-codecombat-certificate.jpg" loading="lazy" width="1447" height="1117">
+          <figcaption><span class="dx-cap-title">CodeCombat certificate of completion for Introduction to Computer Science</span><span class="dx-cap-year">2025</span></figcaption>
         </figure>
-        <figure data-date="2025-04-27" data-award="bronze">
+        <figure data-caption="Holding a Runner-Up 2 award sign at PTTEP Robot Camp with the competition robot" data-date="2025-04-27" data-award="bronze">
           <img src="assets/img/pages/robotics/04-runner-up-award.jpg" alt="Holding a Runner-Up 2 award sign at PTTEP Robot Camp with the competition robot" data-full="assets/img/pages/robotics/04-runner-up-award.jpg" loading="lazy">
+          <figcaption><span class="dx-cap-title">Holding a Runner-Up 2 award sign at PTTEP Robot Camp with the competition robot</span><span class="dx-cap-year">2025</span></figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="tools">
     <div class="wrap">
-      <h3>Tools</h3>
-      <div class="chip-row">
+      <div class="dx-head"><h2><span class="dx-num">03</span>Tools</h2></div>
+      <div class="chip-row dx-tools">
         <span class="chip">Python</span>
         <span class="chip">Swift</span>
         <span class="chip">HTML</span>
@@ -285,8 +319,9 @@
 </div>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="assets/js/translations.js?v=1797818173"></script>
+  <script src="assets/js/translations.js?v=1797822806"></script>
   <script src="assets/js/search-index.js?v=1792999001"></script>
   <script src="assets/js/main.js?v=1792754128"></script>
+  <script src="assets/js/disciplines.js?v=3" defer></script>
 </body>
 </html>

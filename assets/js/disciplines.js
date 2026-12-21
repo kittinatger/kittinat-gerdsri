@@ -71,6 +71,19 @@
     mainBtns[0]?.click();
   });
 
+  // Award badges on certificate cards outside Core Discipline (main.js only
+  // badges that page); same labels and colours.
+  const labels = { champion: 'Champion', gold: 'Gold', silver: 'Silver', bronze: 'Bronze', merit: 'Merit', pass: 'Passed', participate: 'Participant', attend: 'Attended' };
+  if (!document.body.classList.contains('page-core-discipline')) document.querySelectorAll('.dx-certs figure[data-award]').forEach(f => {
+    if (f.querySelector('.award-badge')) return;
+    const label = f.dataset.awardLabel || labels[f.dataset.award];
+    if (!label) return;
+    const b = document.createElement('span');
+    b.className = `award-badge award-badge-${f.dataset.award}`;
+    b.textContent = label;
+    f.appendChild(b);
+  });
+
   // Live counts: <b data-dx-count="selector"> shows how many elements match.
   document.querySelectorAll('[data-dx-count]').forEach(el => {
     el.textContent = document.querySelectorAll(el.dataset.dxCount).length;

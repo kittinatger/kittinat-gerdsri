@@ -30,6 +30,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#eef1f5">
   <link rel="stylesheet" href="assets/css/style.css?v=1792908238">
+<link rel="stylesheet" href="assets/css/disciplines.css?v=3">
 </head>
 
 <body>
@@ -68,22 +69,39 @@
 
   <main id="main-content">
 
-    <section class="page-hero">
-      <div class="wrap">
+    <section class="dx-hero">
+    <div class="wrap dx-hero-grid">
+      <div>
+        <p class="dx-eyebrow"><span>Illustrator</span> · <span>Photoshop</span> · <span>Figma</span></p>
         <h1>Graphics / Drawing</h1>
         <p class="tagline">Inspired by emotion</p>
-        <p class="lede">Art and design are my way of exploring how imagination transforms into visual expression. I'm
-          driven by the challenge of turning ideas into forms that communicate, inspire, and connect — while refining my
-          own creativity and sense of detail along the way. From crafting sleek digital interfaces to illustrating
-          dynamic, expressive scenes, I focus on blending emotion with visual precision. I stay curious, inventive, and
-          committed to creating visuals that feel alive and meaningful.</p>
+        <p class="lede">Art and design are my way of exploring how imagination transforms into visual expression. I'm driven by the challenge of turning ideas into forms that communicate, inspire, and connect — while refining my own creativity and sense of detail along the way. From crafting sleek digital interfaces to illustrating dynamic, expressive scenes, I focus on blending emotion with visual precision. I stay curious, inventive, and committed to creating visuals that feel alive and meaningful.</p>
       </div>
-    </section>
+      <div class="dx-hero-media">
+        <figure class="dx-frame" style="aspect-ratio:4/3"><img src="assets/img/pages/graphics-drawing/02-leopard-portrait.jpg" alt="" width="1072" height="1527" fetchpriority="high"></figure>
+        <div class="dx-stats">
+          <div class="dx-stat dx-glass"><b data-dx-count=".project-card">0</b><span>projects</span></div>
+          <div class="dx-stat dx-glass"><b data-dx-count="#selected-work .gallery figure">0</b><span>artworks</span></div>
+          <div class="dx-stat dx-glass"><b data-dx-count=".chip-row .chip">0</b><span>tools</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section class="section">
+  <nav class="dx-subnav" aria-label="Page sections">
+    <div class="dx-subnav-inner dx-glass">
+      <a href="#projects">Projects</a>
+      <a href="#selected-work">Selected Work</a>
+      <a href="#kao-environment-painting-contest">KAO Environment Painting Contest</a>
+      <a href="#toyota-dream-car-art-contest">Toyota Dream Car Art Contest</a>
+      <a href="#tools">Tools</a>
+    </div>
+  </nav>
+
+    <section class="section" id="projects">
       <div class="wrap">
-        <div class="gallery-heading">
-          <h2>Projects</h2>
+        <div class="gallery-heading dx-head">
+          <h2><span class="dx-num">01</span>Projects</h2>
         </div>
         <div class="project-grid">
           <a class="project-card" href="magnolia.html">
@@ -101,10 +119,10 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="selected-work">
       <div class="wrap">
-        <div class="gallery-heading">
-          <h2>Selected Work</h2>
+        <div class="gallery-heading dx-head">
+          <h2><span class="dx-num">02</span>Selected Work</h2>
         </div>
         <div class="gallery">
           <figure class="wide">
@@ -146,10 +164,10 @@
       </div>
     </section>
 
-    <section class="section section-soft">
+    <section class="section section-soft" id="kao-environment-painting-contest">
       <div class="wrap">
-        <div class="gallery-heading">
-          <h2>KAO Environment Painting Contest</h2>
+        <div class="gallery-heading dx-head">
+          <h2><span class="dx-num">03</span>KAO Environment Painting Contest</h2>
         </div>
         <div class="gallery">
           <figure>
@@ -167,10 +185,10 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="toyota-dream-car-art-contest">
       <div class="wrap">
-        <div class="gallery-heading">
-          <h2>Toyota Dream Car Art Contest</h2>
+        <div class="gallery-heading dx-head">
+          <h2><span class="dx-num">04</span>Toyota Dream Car Art Contest</h2>
         </div>
         <div class="gallery">
         <figure class="landscape">
@@ -184,10 +202,10 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="tools">
       <div class="wrap">
-        <h3>Tools</h3>
-        <div class="chip-row">
+        <div class="dx-head"><h2><span class="dx-num">05</span>Tools</h2></div>
+        <div class="chip-row dx-tools">
           <span class="chip">Adobe Illustrator</span>
           <span class="chip">Adobe Photoshop</span>
           <span class="chip">Canva</span>
@@ -282,9 +300,10 @@
   </div>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="assets/js/translations.js?v=1797818173"></script>
+  <script src="assets/js/translations.js?v=1797822806"></script>
   <script src="assets/js/search-index.js?v=1792999001"></script>
   <script src="assets/js/main.js?v=1792754128"></script>
+  <script src="assets/js/disciplines.js?v=3" defer></script>
 </body>
 
 </html>
